@@ -9,6 +9,20 @@
     },
     "systems": [
         {
+            "title": "Daggerheart",
+            "id": "materialdeck-daggerheart",
+            "system": "daggerheart",
+            "author": "3xbun",
+            "url": "https://github.com/3xbun/materialdeck-daggerheart",
+            "manifest": "https://github.com/3xbun/materialdeck-daggerheart/releases/download/v0.1.0/module.json",
+            "repository": "https://github.com/3xbun/materialdeck-daggerheart",
+            "documentation": "https://github.com/3xbun/materialdeck-daggerheart/blob/main/README.md",
+            "compatibility": {
+                "minimum": "2.2.0"
+            },
+            "version": "0.1.0"
+        },
+        {
             "title": "Dungeons & Dragons 5e",
             "id": "materialdeck-dnd5e",
             "system": "dnd5e",

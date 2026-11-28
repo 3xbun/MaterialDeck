@@ -10,6 +10,7 @@ Currently, the following gaming systems are supported:
 
 |System|Material Deck Module|Documentation|Project Source|Author|
 |------|--------------------|-------------|--------------|------|
+|[Daggerheart](https://foundryvtt.com/packages/daggerheart) | [Material Deck - Daggerheart](https://github.com/3xbun/materialdeck-daggerheart) | [link](https://github.com/3xbun/materialdeck-daggerheart/blob/main/README.md) | [link](https://github.com/3xbun/materialdeck-daggerheart) | [3xbun](https://github.com/3xbun)|
 |[Dungeons & Dragons 5e](https://foundryvtt.com/packages/dnd5e) | [Material Deck - Dungeons & Dragons 5e](https://foundryvtt.com/packages/materialdeck-dnd5e) | [link](https://materialfoundry.github.io/MaterialDeck_DnD5e) | [link](https://github.com/MaterialFoundry/MaterialDeck_DnD5e)|[Material Foundry](https://github.com/MaterialFoundry)|
 |[Pathfinder 1](https://foundryvtt.com/packages/pf1)          | [Material Deck - Pathfinder 1](https://foundryvtt.com/packages/materialdeck-pf1) | [link](https://materialfoundry.github.io/MaterialDeck_PF1) | [link](https://github.com/MaterialFoundry/MaterialDeck_PF1)|[Material Foundry](https://github.com/MaterialFoundry)|
 |[Pathfinder 2e](https://foundryvtt.com/packages/pf2e)          | [Material Deck - Pathfinder 2e](https://foundryvtt.com/packages/materialdeck-pf2e) | [link](https://materialfoundry.github.io/MaterialDeck_PF2e) | [link](https://github.com/MaterialFoundry/MaterialDeck_PF2e)|[Material Foundry](https://github.com/MaterialFoundry)|
