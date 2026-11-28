@@ -14,13 +14,13 @@
             "system": "daggerheart",
             "author": "3xbun",
             "url": "https://github.com/3xbun/materialdeck-daggerheart",
-            "manifest": "https://github.com/3xbun/materialdeck-daggerheart/releases/download/v0.1.3/module.json",
+            "manifest": "https://github.com/3xbun/materialdeck-daggerheart/releases/download/v0.1.4/module.json",
             "repository": "https://github.com/3xbun/materialdeck-daggerheart",
             "documentation": "https://github.com/3xbun/materialdeck-daggerheart/blob/main/README.md",
             "compatibility": {
                 "minimum": "2.2.0"
             },
-            "version": "0.1.3"
+            "version": "0.1.4"
         },
         {
             "title": "Dungeons & Dragons 5e",
